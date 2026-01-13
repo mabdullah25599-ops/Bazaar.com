@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Order - Bazaar.com</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo"><i class="fas fa-leaf"></i> Bazaar.com</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" style="color: var(--color-primary); font-weight: bold;">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container" style="padding: 4rem 1rem; max-width: 600px;">
+        <h1 style="color: var(--color-primary); margin-bottom: 2rem; text-align: center;">Contact Us / Custom Order</h1>
+
+        <form style="background: white; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.1); border-radius: 8px;">
+            <div style="margin-bottom: 1rem;">
+                <label style="display: block; margin-bottom: 0.5rem;">Your Name</label>
+                <input type="text" required
+                    style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px;">
+            </div>
+            <div style="margin-bottom: 1rem;">
+                <label style="display: block; margin-bottom: 0.5rem;">Phone Number</label>
+                <input type="tel" required
+                    style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px;">
+            </div>
+            <div style="margin-bottom: 1rem;">
+                <label style="display: block; margin-bottom: 0.5rem;">Message / Bulk Order Details</label>
+                <textarea required rows="5"
+                    style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px;"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+
+        <div style="margin-top: 3rem; text-align: center;">
+            <h3>Need Help?</h3>
+            <p>Email: support@bazaar.com</p>
+            <p>Phone: +880 1XXX XXXXXX</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Bazaar.com. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Handling query param for product pre-fill if redirected -->
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const product = urlParams.get('product');
+        if (product) {
+            document.querySelector('textarea').value = `I would like to order: ${product}`;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bazaar.com - Buy Regional Agricultural Crops Directly from Farmers</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo"><i class="fas fa-leaf"></i> Bazaar.com</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://placehold.co/1200x600/2E7D32/FFFFFF?text=Agricultural+Fields'); background-size: cover; padding: 100px 0; color: white; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">Buy Regional Agricultural Crops Directly from Farmers</h1>
+            <p style="font-size: 1.25rem; margin-bottom: 2rem;">Fresh Potatoes, Onions, Dry Fish, and Grains from Bangladesh's best regions.</p>
+            <a href="products.html" class="btn btn-primary" style="background-color: var(--color-accent);">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products" style="padding: 4rem 0;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 2rem; color: var(--color-primary);">Featured Products</h2>
+            <div id="featured-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+                <!-- Products will be injected here by JS -->
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="products.html" class="btn btn-secondary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" style="background-color: #fff; padding: 4rem 0; text-align: center;">
+        <div class="container">
+            <h2 style="margin-bottom: 3rem; color: var(--color-primary);">How It Works</h2>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 3rem;">
+                <div class="step" style="flex: 1; min-width: 250px;">
+                    <i class="fas fa-tractor" style="font-size: 3rem; color: var(--color-primary); margin-bottom: 1rem;"></i>
+                    <h3>1. Farmer Lists Crops</h3>
+                    <p>Local farmers list their high-quality regional crops.</p>
+                </div>
+                <div class="step" style="flex: 1; min-width: 250px;">
+                    <i class="fas fa-truck-moving" style="font-size: 3rem; color: var(--color-primary); margin-bottom: 1rem;"></i>
+                    <h3>2. We Collect & Deliver</h3>
+                    <p>Bazaar.com ensures reliable delivery via BD Post Office.</p>
+                </div>
+                <div class="step" style="flex: 1; min-width: 250px;">
+                    <i class="fas fa-home" style="font-size: 3rem; color: var(--color-primary); margin-bottom: 1rem;"></i>
+                    <h3>3. You Receive Fresh</h3>
+                    <p>Pay Cash on Delivery and enjoy authentic regional products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust / Why Choose Us -->
+    <section class="trust" style="padding: 4rem 0;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 2rem;">Why Choose Bazaar.com?</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="feature-card" style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                    <h3 style="color: var(--color-secondary); margin-bottom: 0.5rem;">Supports Farmers</h3>
+                    <p>We cut out the middlemen so farmers get a fair price.</p>
+                </div>
+                <div class="feature-card" style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                    <h3 style="color: var(--color-secondary); margin-bottom: 0.5rem;">Authentic Origin</h3>
+                    <p>We guarantee products come from their famous regions (e.g., Munshiganj Potatoes).</p>
+                </div>
+                <div class="feature-card" style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                    <h3 style="color: var(--color-secondary); margin-bottom: 0.5rem;">Reliable Delivery</h3>
+                    <p>Partnered with Bangladesh Post Office for country-wide reach.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Bazaar.com. All rights reserved.</p>
+            <div class="trust-badges">
+                <p>Incubated at University of Chittagong Innovation Hub (UIH-CU)</p>
+                <p>Delivery supported by Bangladesh Post Office</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

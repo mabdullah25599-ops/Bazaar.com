@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Bazaar.com</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Roboto:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo"><i class="fas fa-leaf"></i> Bazaar.com</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" style="color: var(--color-primary); font-weight: bold;">Products</a>
+                    </li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section style="background-color: var(--color-primary); color: white; padding: 2rem 0; text-align: center;">
+        <div class="container">
+            <h1>All Agricultural Products</h1>
+            <p>Fresh from the farm to your doorstep.</p>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section style="padding: 4rem 0;">
+        <div class="container">
+            <div id="products-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Modal -->
+    <div id="order-modal"
+        style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.5);">
+        <div
+            style="background-color: #fff; margin: 10% auto; padding: 2rem; border-radius: 8px; width: 90%; max-width: 500px; position: relative;">
+            <span onclick="closeOrderModal()"
+                style="position: absolute; right: 1rem; top: 1rem; font-size: 1.5rem; cursor: pointer;">&times;</span>
+            <h2 style="margin-bottom: 1.5rem; color: var(--color-primary);">Place Order</h2>
+            <form id="order-form">
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; margin-bottom: 0.5rem;">Product</label>
+                    <input type="text" id="modal-product-name" readonly
+                        style="width: 100%; padding: 0.5rem; border: 1px solid #ccc; background: #f9f9f9;">
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; margin-bottom: 0.5rem;">Price</label>
+                    <input type="text" id="modal-product-price" readonly
+                        style="width: 100%; padding: 0.5rem; border: 1px solid #ccc; background: #f9f9f9;">
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; margin-bottom: 0.5rem;">Your Name</label>
+                    <input type="text" required style="width: 100%; padding: 0.5rem; border: 1px solid #ccc;">
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; margin-bottom: 0.5rem;">Phone Number</label>
+                    <input type="tel" required style="width: 100%; padding: 0.5rem; border: 1px solid #ccc;">
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; margin-bottom: 0.5rem;">Delivery Address</label>
+                    <textarea required
+                        style="width: 100%; padding: 0.5rem; border: 1px solid #ccc; height: 80px;"></textarea>
+                </div>
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom: 0.5rem;">Quantity (kg)</label>
+                    <input type="number" min="1" value="5" required
+                        style="width: 100%; padding: 0.5rem; border: 1px solid #ccc;">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Order (Cash on
+                    Delivery)</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Bazaar.com. All rights reserved.</p>
+            <div class="trust-badges">
+                <p>Incubated at University of Chittagong Innovation Hub (UIH-CU)</p>
+                <p>Delivery supported by Bangladesh Post Office</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
